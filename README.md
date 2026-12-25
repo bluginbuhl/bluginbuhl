@@ -7,7 +7,7 @@
 Flagstaff, AZ
 
 <!-- Badges must stay on one source line; GitHub inserts <br> between them otherwise. -->
-[![Enthought](https://img.shields.io/badge/Enthought-Sr._Scientific_SW_Dev-1a7f8c?style=flat-square)](https://www.enthought.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-benluginbuhl-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/benluginbuhl) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285f4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=lAqY7oIAAAAJ&hl=en) [![Dark Sky Partners](https://img.shields.io/badge/Dark_Sky_Partners-Consulting-0b1d3a?style=flat-square)](https://darkskypartners.com/) [![Flagstaff Dark Skies Coalition](https://img.shields.io/badge/Flagstaff_Dark_Skies-Board_Member-3b2f63?style=flat-square)](https://flagstaffdarkskies.org/)
+[![Enthought](https://img.shields.io/badge/Enthought-Sr._Scientific_SW_Dev-1a7f8c?style=flat-square)](https://www.enthought.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-benluginbuhl-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/benluginbuhl) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285f4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=lAqY7oIAAAAJ&hl=en) [![Dark Sky Partners](https://img.shields.io/badge/Dark_Sky_Partners-Consulting-f5a623?style=flat-square)](https://darkskypartners.com/) [![Flagstaff Dark Skies Coalition](https://img.shields.io/badge/Flagstaff_Dark_Skies-Board_Member-3b2f63?style=flat-square)](https://flagstaffdarkskies.org/)
 
 </div>
 
