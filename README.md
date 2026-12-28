@@ -15,29 +15,11 @@ Flagstaff, AZ
 
 ## About
 
-I'm a materials scientist who became a software developer, and I've kept both
-halves. My PhD work was on organic photovoltaics: measuring why solar cells lose
-voltage, and using solid-state NMR and molecular dynamics to work out what the
-molecules were doing. Somewhere along the way I noticed I was spending more time on
-the analysis tooling than on the experiments, and that the tooling was the part
-I actually enjoyed more.
+I started out in materials science (PhD in organic photovoltaics) and moved into software after realizing I enjoyed writing analysis scripts way more than running experiments.
 
-Now I build scientific software at [Enthought](https://www.enthought.com/) for
-research teams with that same problem: real data, real physics, and not enough spare
-engineering time or expertise. The projects range from simple data parsers to full
-web apps with visualizations, analysis tools, and reporting built in.
+Now I build scientific software at [Enthought](https://www.enthought.com). This includes everything from quick data parsers to full web apps with visualizations and reporting. I also train research teams on software engineering practices like project scoping, CI/CD, and getting useful work out of AI coding tools.
 
-The other half of the job is teaching scientists to do it themselves. I train
-research teams in software development practice: scoping a complex project,
-building custom tooling, setting up CI/CD, and getting useful work out of AI coding
-tools.
-
-Outside of work I do light pollution analysis and dark sky advocacy in
-Flagstaff, the world's first International Dark Sky City. The measurement side
-of it is not far from the photometry I was doing on solar cells.
-
-The rest of my time goes to camping, hiking, and mountain biking. At home I
-play guitar, cook, read, and spend a fair number of evenings gaming.
+Outside of work, I do light pollution analysis and dark sky advocacy in Flagstaff
 
 ---
 
