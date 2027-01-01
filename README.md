@@ -46,7 +46,7 @@ Outside of work, I do light pollution analysis and dark sky advocacy in Flagstaf
 ## Research
 
 <!-- RESEARCH_STATS:start -->
-[**Google Scholar**](https://scholar.google.com/citations?user=lAqY7oIAAAAJ&hl=en) · 1,004 citations · h-index 12 · 17 indexed works <br/><sub>Metrics via [OpenAlex](https://openalex.org/), refreshed Dec 2026. Scholar reports higher totals because it indexes more citing sources.</sub>
+[**Google Scholar**](https://scholar.google.com/citations?user=lAqY7oIAAAAJ&hl=en) · 1,005 citations · h-index 12 · 17 indexed works <br/><sub>Metrics via [OpenAlex](https://openalex.org/), refreshed Jan 2027. Scholar reports higher totals because it indexes more citing sources.</sub>
 <!-- RESEARCH_STATS:end -->
 
 Organic photovoltaics and photodetectors, non-fullerene acceptors, charge
